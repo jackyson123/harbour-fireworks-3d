@@ -74,6 +74,23 @@ export class HarbourAudio {
     }
   }
 
+  /** Freeze the audio clock with the music (used by pause). */
+  suspend(): void {
+    try {
+      void this.ctx?.suspend();
+    } catch {
+      /* ignore */
+    }
+  }
+
+  resume(): void {
+    try {
+      void this.ctx?.resume();
+    } catch {
+      /* ignore */
+    }
+  }
+
   setMuted(muted: boolean): void {
     this.muted = muted;
     if (this.master && this.ctx) {

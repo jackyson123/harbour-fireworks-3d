@@ -111,8 +111,12 @@ export function GameShell() {
     setMuted(engine.audio.isMuted);
 
     const onResize = () => engine.world.resize(window.innerWidth, window.innerHeight);
+    const onVisibility = () => {
+      if (document.hidden) engine.pause();
+    };
     window.addEventListener("resize", onResize);
     window.addEventListener("orientationchange", onResize);
+    document.addEventListener("visibilitychange", onVisibility);
 
     const testHooks = {
       ready: true,
@@ -136,6 +140,7 @@ export function GameShell() {
     return () => {
       window.removeEventListener("resize", onResize);
       window.removeEventListener("orientationchange", onResize);
+      document.removeEventListener("visibilitychange", onVisibility);
       delete (window as unknown as { __fireworks?: unknown }).__fireworks;
       engine.dispose();
       engineRef.current = null;

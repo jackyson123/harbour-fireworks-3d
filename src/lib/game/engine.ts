@@ -147,12 +147,14 @@ export class FireworksEngine {
   pause(): void {
     if (this.phase !== "playing") return;
     this.phase = "paused";
+    this.audio.suspend();
     this.emitHud(true);
   }
 
   resume(): void {
     if (this.phase !== "paused") return;
     this.phase = "playing";
+    this.audio.resume();
     this.lastFrame = 0;
     this.emitHud(true);
   }
@@ -171,6 +173,7 @@ export class FireworksEngine {
   }
 
   restart(): void {
+    this.audio.resume();
     this.start(this.trackId);
   }
 
