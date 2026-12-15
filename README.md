@@ -4,6 +4,8 @@
 
 **Live:** https://harbour-fireworks-3d.vercel.app
 
+![維港幻彩煙花大師 3D](/og.png)
+
 一個以 Next.js 15、TypeScript、Tailwind CSS 4、Three.js 同 Web Audio API 砌成的 3D 維港夜景節奏遊戲 — 所有音效同音樂都是即時合成，無任何音檔或網絡請求。
 
 ---

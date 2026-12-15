@@ -6,12 +6,12 @@ export const LANE_CSS: readonly [string, string, string] = ["#ffb43c", "#ff4fa8"
 export const LANE_NAMES_CN: readonly [string, string, string] = ["左", "中", "右"];
 
 export const RING_Y = 19.5;
-export const RING_Z = -9;
-export const BARGE_Z = -7.5;
+export const RING_Z = -1;
+export const BARGE_Z = 1.5;
 export const WATER_Y = 0;
 export const CITY_Z = -104;
 
 export const CAMERA = {
   desktop: { position: [0, 12, 50] as const, target: [0, 7.5, -30] as const, fov: 42 },
-  portrait: { position: [0, 11, 57] as const, target: [0, 8, -24] as const, fov: 52 },
+  portrait: { position: [0, 11, 58] as const, target: [0, 8, -24] as const, fov: 58 },
 };
