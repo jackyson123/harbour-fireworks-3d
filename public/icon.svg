@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#12325a"/>
+      <stop offset="60%" stop-color="#050d1c"/>
+      <stop offset="100%" stop-color="#02050c"/>
+    </radialGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe6f7"/>
+      <stop offset="55%" stop-color="#ff8ad4"/>
+      <stop offset="100%" stop-color="#ff4fa8"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb43c"/>
+      <stop offset="50%" stop-color="#ff4fa8"/>
+      <stop offset="100%" stop-color="#37d7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g transform="translate(32 28) scale(0.62)">
+    <g>
+      <path d="M0,-4 C13,-16 15,-38 0,-46 C-15,-38 -13,-16 0,-4 Z" fill="url(#petal)" transform="rotate(0)"/>
+      <path d="M0,-4 C13,-16 15,-38 0,-46 C-15,-38 -13,-16 0,-4 Z" fill="url(#petal)" transform="rotate(72)"/>
+      <path d="M0,-4 C13,-16 15,-38 0,-46 C-15,-38 -13,-16 0,-4 Z" fill="url(#petal)" transform="rotate(144)"/>
+      <path d="M0,-4 C13,-16 15,-38 0,-46 C-15,-38 -13,-16 0,-4 Z" fill="url(#petal)" transform="rotate(216)"/>
+      <path d="M0,-4 C13,-16 15,-38 0,-46 C-15,-38 -13,-16 0,-4 Z" fill="url(#petal)" transform="rotate(288)"/>
+    </g>
+    <circle r="5" fill="#fff6fc"/>
+  </g>
+  <path d="M4 47 Q16 42 32 47 T60 47" stroke="url(#wave)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9"/>
+</svg>
