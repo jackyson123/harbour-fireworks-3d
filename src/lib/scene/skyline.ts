@@ -395,7 +395,7 @@ export class Skyline {
     this.group.add(new THREE.Points(geo, mat));
 
     // clock tower nod on the left
-    const towerGeo = new THREE.BoxGeometry(2.8, 11, 2.8);
+    const towerGeo = new THREE.BoxGeometry(2.4, 12, 2.4);
     const towerMat = new THREE.MeshStandardMaterial({
       color: 0x1a1410,
       roughness: 0.9,
@@ -405,24 +405,24 @@ export class Skyline {
     this.materials.push(towerMat);
     this.geos.push(towerGeo);
     const tower = new THREE.Mesh(towerGeo, towerMat);
-    tower.position.set(-54, 5.5, waterline + 6);
+    tower.position.set(-54, 6, waterline + 6);
     this.group.add(tower);
     const capGeo = new THREE.BoxGeometry(2.9, 1.6, 2.9);
     this.geos.push(capGeo);
     const cap = new THREE.Mesh(capGeo, towerMat);
-    cap.position.set(-54, 11.6, waterline + 6);
+    cap.position.set(-54, 12.6, waterline + 6);
     this.group.add(cap);
     const spireGeo = new THREE.BoxGeometry(0.4, 2.2, 0.4);
     this.geos.push(spireGeo);
     const capSpire = new THREE.Mesh(spireGeo, towerMat);
-    capSpire.position.set(-54, 13.5, waterline + 6);
+    capSpire.position.set(-54, 14.6, waterline + 6);
     this.group.add(capSpire);
-    const faceGeo = new THREE.CircleGeometry(1.15, 20);
+    const faceGeo = new THREE.CircleGeometry(0.85, 20);
     this.geos.push(faceGeo);
-    const faceMat = new THREE.MeshBasicMaterial({ color: 0xfff0cf, toneMapped: false, transparent: true, opacity: 0.9 });
+    const faceMat = new THREE.MeshBasicMaterial({ color: 0xffe2b0, toneMapped: false, transparent: true, opacity: 0.75 });
     this.extra.push(faceMat);
     const face = new THREE.Mesh(faceGeo, faceMat);
-    face.position.set(-54, 8.4, waterline + 7.45);
+    face.position.set(-54, 9.6, waterline + 7.25);
     this.group.add(face);
   }
 

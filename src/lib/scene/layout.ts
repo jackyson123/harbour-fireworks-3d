@@ -13,5 +13,5 @@ export const CITY_Z = -104;
 
 export const CAMERA = {
   desktop: { position: [0, 12, 50] as const, target: [0, 7.5, -30] as const, fov: 42 },
-  portrait: { position: [0, 12.5, 68] as const, target: [0, 9, -28] as const, fov: 46 },
+  portrait: { position: [0, 11.5, 62] as const, target: [0, 8.5, -26] as const, fov: 52 },
 };
