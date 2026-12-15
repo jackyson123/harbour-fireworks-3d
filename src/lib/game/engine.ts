@@ -322,8 +322,11 @@ export class FireworksEngine {
     this.lastFrame = timestamp;
 
     if (this.phase === "playing") {
-      const audioTime = this.manualClock ? null : this.audio.songTime;
-      this.songTime = audioTime !== null ? Math.max(this.songTime, audioTime) : this.songTime + dt;
+      if (!this.manualClock) {
+        // the audio clock is authoritative; wall time is only the fallback
+        const audioTime = this.audio.songTime;
+        this.songTime = audioTime !== null ? Math.max(this.songTime, audioTime) : this.songTime + dt;
+      }
       this.step(dt);
     }
     if (this.phase !== "playing") this.world.fireworks.attract(dt);
